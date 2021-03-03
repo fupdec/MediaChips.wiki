@@ -13,8 +13,8 @@
 👱‍♀️ 2 - add marker with performer  <br>
 ❤️ 3 - add favorite marker <br>
 🔖 4 - add bookmark marker (with text) <br>
-🔙 [ - jump to previous marker <br>
-🔜 ] - jump to next marker <br>
+🔙 < - jump to previous marker <br>
+🔜 > - jump to next marker <br>
 
 ***
 Only work if you clicked on the video itself. After clicking on a button bar or playlist, the keyboard shortcuts stop working. This is done so that the buttons are only activated while the player is being used.
