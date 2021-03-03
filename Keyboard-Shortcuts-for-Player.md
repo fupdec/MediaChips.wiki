@@ -6,6 +6,7 @@
 ⏮️ z - previous video <br>
 ⏹️ x - stop video <br>
 ⏭️ c - next video <br>
+⬛ f - toggle fullscreen <br>
 📄 p - toggle playlist <br>
 📑 m - toggle markers list <br>
 🏷️ 1 - add marker with tag  <br>
